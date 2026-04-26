@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { Shield, ArrowRight, Play, Search, Activity, Hash, Terminal } from 'lucide-react';
 

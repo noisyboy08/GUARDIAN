@@ -1,39 +1,59 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap');
 
 @theme {
-  --color-guardian-dark: #000000;
-  --color-guardian-blue: #0044ff;
-  --color-guardian-green: #00ff66;
-  --color-guardian-amber: #ffaa00;
-  --color-guardian-red: #ff3333;
-  --color-guardian-gray: #888888;
-  --color-guardian-white: #ffffff;
-  
-  --font-sans: "Space Grotesk", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+  --color-g-bg:     #080808;
+  --color-g-panel:  #0f0f0f;
+  --color-g-hover:  #141414;
+  --color-g-b1:     #1a1a1a;
+  --color-g-b2:     #2a2a2a;
+  --color-g-t1:     #ffffff;
+  --color-g-t2:     #888888;
+  --color-g-t3:     #444444;
+  --color-g-red:    #ff2424;
+  --color-g-green:  #00ff41;
+  --color-g-amber:  #ffaa00;
+  --color-g-blue:   #4488ff;
+
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-mono:    "JetBrains Mono", monospace;
 }
 
-:root {
-  color-scheme: dark;
-}
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
-  background-color: var(--color-guardian-dark);
-  color: var(--color-guardian-white);
-  font-family: var(--font-sans);
+  background-color: #080808;
+  color: #ffffff;
+  font-family: "JetBrains Mono", monospace;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
-.font-mono {
-  font-family: var(--font-mono);
-}
+::selection { background: #ffffff; color: #080808; }
 
-.glass-panel {
-  @apply bg-white/[0.03] backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl;
-}
+/* Utility classes */
+.font-display { font-family: "Barlow Condensed", sans-serif; }
+.font-mono    { font-family: "JetBrains Mono", monospace; }
 
-.text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-white/60;
+/* Terminal cursor blink */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
 }
+.cursor-blink { animation: blink 1s step-end infinite; }
+
+/* Status green pulse */
+@keyframes status-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+.status-blink { animation: status-pulse 1s ease-in-out infinite; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #080808; }
+::-webkit-scrollbar-thumb { background: #1a1a1a; }
+::-webkit-scrollbar-thumb:hover { background: #333333; }

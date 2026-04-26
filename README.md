@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+# GUARDIAN // BUREAU
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/guardian-bureau/platform/main/public/og-image.png" alt="GUARDIAN // BUREAU Platform" width="800">
+</div>
 
-Currently, two official plugins are available:
+## Military-Grade Threat Intelligence for the Solana Ecosystem
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+GUARDIAN operates as a high-fidelity, brutally fast web application that cross-references smart contract patterns against 47 verified threat vectors. Designed with command-line aesthetics and execution speed in mind.
 
-## React Compiler
+### Core Capabilities
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **`SCANNER.EXE`**: 10-second contract threat analysis. Paste an address, run the engine, and get a unified Guardian Score. Automatically detects mint authorities, honeypots, LP lock thresholds, and developer wallet dumps.
+- **`VAULT.LOGS`**: 24/7 wallet surveillance. Connect a wallet address for live P&L generation and automated portfolio scanning. Execute `EXIT_POSITION` directly from the dashboard if a monitored asset's Guardian Score collapses.
+- **`THREAT.NET`**: Collective intelligence network. A decentralized ledger of community-submitted threat reports. Earn `$BAGS` by verifying rugged contracts or submitting active honeypot alerts before they execute.
+- **`INTEL.AI`**: Direct interface to the Guardian natural language engine. Request plain-English risk assessments, ask questions about specific threat vectors, or trigger a full contextual portfolio breakdown.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Deploy Guardian locally or via Vercel. 
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Local Development
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Clone and install dependencies:
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Start the development server:
+```bash
+npm run dev
 ```
+
+### 🌍 Vercel Deployment
+
+This project is fully optimized for zero-config Vercel deployment. 
+
+1. Push your repository to GitHub.
+2. Import the project using Vercel Dashboard.
+3. The root directory is `./` and the Build Command is `npm run build`.
+
+Vercel configuration (`vercel.json`) is already included to manage proper Single-Page Application (SPA) routing, asset caching, and security headers.
+
+---
+
+## 🛠️ Stack & Architecture
+
+- **Framework**: React 18 
+- **Build Tool**: Vite 8 (with Turbopack capabilities via Rolldown/esbuild)
+- **Styling**: Tailwind CSS v4 (vanilla CSS variables + system integrations)
+- **Animations**: Framer Motion + standard HTML5 Canvas implementations
+- **Routing**: React Router DOM (v6)
+- **State**: Ephemeral component-level state mimicking backend execution
+
+### Design Philosophy
+
+Guardian employs a "brutalist military" aesthetic. The entire UI uses exactly one border thickness (`1px solid #1a1a1a` / `#333333`), a pure `#080808` background, and system default monospace fonts. It leverages keyframes for glitching and particle canvas rendering for dynamic text.
+
+No fluff. Just execution.
+
+---
+
+## ⚡ Key Commands (Platform Simulation)
+
+* **[ DEPLOY_SCANNER ]**: Executes the 5-stage contract scan simulation.
+* **[ INIT_SCAN ]**: Universally placed fast-action command that routes user immediately to Scanner input.
+* **[ EXECUTE_EXIT ]**: Simulates calculating slippage, executing an on-chain transaction, and clearing a critical position from `VAULT.LOGS`.
+* **[ TRANSMIT_REPORT ]**: Uploads a vector flag to the community `THREAT.NET` feed.
+
+---
+
+*Property of GUARDIAN // BUREAU.*
+*UNAUTHORIZED ACCESS LOGGED AND TRACED.*
